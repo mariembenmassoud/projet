@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E3F2FD">
+
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:text="Bienvenue !"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#906E07"
+        android:layout_marginBottom="40dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Email -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        app:hintTextColor="#906E07"
+        app:boxStrokeColor="#906E07">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/email"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Mot de passe (optionnel, conservé pour compatibilité) -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        app:hintTextColor="#906E07"
+        app:boxStrokeColor="#906E07"
+        app:passwordToggleEnabled="true">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/password"
+            android:hint="Mot de passe"
+            android:inputType="textPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Mot de passe oublié ? -->
+    <TextView
+        android:id="@+id/tvForgotPassword"
+        android:text="Mot de passe oublié ?"
+        android:textColor="#054476"
+        android:textSize="14sp"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_gravity="end"
+        android:layout_marginBottom="24dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Connexion classique email + mot de passe (facultatif) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnLogin"
+        android:text="Se connecter"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#054476"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="16dp"
+        app:cornerRadius="12dp"/>
+
+    <!-- Connexion avec Email seulement → Magic Link (PRINCIPAL) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnLoginEmailOnly"
+        android:text="Se connecter avec Email (lien magique)"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#947005"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="16dp"
+        app:cornerRadius="12dp"
+        app:icon="@drawable/ic_mail"
+        app:iconGravity="textStart"
+        app:iconPadding="12dp"/>
+
+    <!-- Connexion avec Facebook (désactivé pour l'instant) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnLoginFacebook"
+        android:text="Se connecter avec Facebook"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#3b5998"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="24dp"
+        app:cornerRadius="12dp"
+        app:icon="@drawable/ic_facebook"
+        app:iconGravity="textStart"
+        app:iconPadding="12dp"
+        android:enabled="false"
+        android:alpha="0.6"/>
+
+    <!-- Lien vers Inscription (si tu gardes un écran d'inscription) -->
+    <TextView
+        android:id="@+id/tvRegister"
+        android:text="Pas de compte ? S'inscrire"
+        android:textColor="#054476"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>

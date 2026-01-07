@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "234257212694",
+    "project_id": "apptouristique",
+    "storage_bucket": "apptouristique.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:234257212694:android:ef28f422b76432cc125c37",
+        "android_client_info": {
+          "package_name": "tn.rnu.isetr.apptouristique"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmqjI9ZASMExvmiqsGpHicfKcpDL_TKuc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

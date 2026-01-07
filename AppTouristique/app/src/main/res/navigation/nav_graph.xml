@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="tn.rnu.isetr.apptouristique.ui.home.HomeFragment"
+        android:label="Accueil" />
+
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="tn.rnu.isetr.apptouristique.ui.search.SearchFragment"
+        android:label="Recherche" />
+
+    <fragment
+        android:id="@+id/reservationsFragment"
+        android:name="tn.rnu.isetr.apptouristique.ui.reservations.ReservationsFragment"
+        android:label="Réservations" />
+
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="tn.rnu.isetr.apptouristique.ui.favorites.FavoritesFragment"
+        android:label="Favoris" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="tn.rnu.isetr.apptouristique.ui.profile.ProfileFragment"
+        android:label="Profil" />
+
+</navigation>
